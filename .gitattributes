@@ -1,0 +1,3 @@
+# Keep line endings as LF in every checkout, whatever the editor or OS.
+* text=auto eol=lf
+*.png binary
