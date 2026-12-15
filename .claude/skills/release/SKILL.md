@@ -15,7 +15,7 @@ Run these steps in order. Stop at the first failure and report it; don't commit.
 
 1. **Base.** `git fetch origin main`. If this branch's previous PR is merged
    and the branch isn't based on the latest `origin/main`, stop: the branch
-   must be restarted from `origin/main` first (CLAUDE.md).
+   must be restarted from `origin/main` first (AGENTS.md).
 2. **Solve.** If `src/engine.js` or `src/levels.js` changed, run `npm run solve`.
    Every level must be solvable. Note any par that changed (old → new) for the PR:
    a rule change that moves the par of a level it wasn't meant to touch is a
@@ -28,7 +28,7 @@ Run these steps in order. Stop at the first failure and report it; don't commit.
    - `HANDOVER.md`: rules, level format, file map, level count, commands.
    - `BACKLOG.md`: strike what this closed, add what it opened, record any
      decision Cathal made (including ideas turned down).
-   - `CLAUDE.md`: only when a file, command or rule changed.
+   - `AGENTS.md`: only when a file, command or rule changed.
 5. **Checks.** `npm run check` must exit 0 (any change to `src/` or `pwa/`).
    Then read the diff of `src/` and confirm each edit actually landed.
 6. **Commit** with a short summary message.
